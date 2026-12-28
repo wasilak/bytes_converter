@@ -1,4 +1,4 @@
-FROM ruby:4.0
+FROM ruby:4.1
 COPY . /usr/src/app
 WORKDIR /usr/src/app
 RUN bundle install
